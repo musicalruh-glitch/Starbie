@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 1 | 16.38h | 10 |
+| Week 1 | Tier 1 | 16.8h | 10 |
 
 ## Contents
 
@@ -140,9 +140,13 @@ after soldering image:
 
 ### 2026-12-10: build sesh start: 3:09pm
 
-**0.63h**
+**1.05h**
 
 build sesh start: 3:09pm
+
+before soldering:
+
+![IMG_6067](https://halflife.hackclub-assets.com/sessions/Jm7w9UTQoKVUN7NGeWRFpC07tRwNQzJ5/53ed1998047fda6fe8ba8301d6cc62bd45fdce94183ecd1359d3043f2fec43d0.jpg)
 
 expecting this to be short because i’m only soldering on the mpu6050 module :))
 
@@ -156,8 +160,16 @@ i figured out an arrangement of what i’m going to do, but i might need some he
 
 break start: 3:47pm
 
-never mind, i’ll continue this tommorow :)
+never mind, i’ll continue this!
 
-![IMG_6035](https://halflife.hackclub-assets.com/sessions/Jm7w9UTQoKVUN7NGeWRFpC07tRwNQzJ5/e05224104dcb2364463c4080c884767bf60f43015705a0be61c44b4359b90a1d.jpg)
+build sesh resume: 9:51pm the next day
 
-![IMG_5981](https://halflife.hackclub-assets.com/sessions/Jm7w9UTQoKVUN7NGeWRFpC07tRwNQzJ5/d9256b78fb2b49638aa8fb2c5432fb39fb6cd005a5cf5b2de9a80725166ab1b9.jpg)
+Log 3: 10:16pm
+
+I finished soldering on the mpu6050 module!! i’m going to put the code in my board now and see how it works, even though i don’t have the switches quite yet. little battle scar on my dht11 sensor, i was so stressed i accidentally melted the plastic T-T
+
+after soldering:
+
+![IMG_6069](https://halflife.hackclub-assets.com/sessions/Jm7w9UTQoKVUN7NGeWRFpC07tRwNQzJ5/f619aaa8d953b5ef11bcece5d4e2b162022d8448d850ee779ef92d8ce5309678.jpg)
+
+next sesh: firmware and shi
